@@ -88,7 +88,7 @@ function updateonhanbtn(){
 }
 
 function onRemove(eds){
-    let getconfirm=confirm(`Are You Sure ?`)
+    let getconfirm=confirm(`Are You Sure you want to delete ?`)
     if(getconfirm){
         let remove_ID=eds.getAttribute('data-id')
         let removeindex=todoArr.findIndex(v=>v.id == remove_ID);
