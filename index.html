@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="https://kit.fontawesome.com/5ad2d44d4d.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>todo task</title>
+</head>
+<body>
+    <h3 class="bg-info p-4 m-4 text-center text-white  rounded ">Todo-Task</h3>
+    <div class="container mt-4">
+        <div class="row">
+           <div class="col-md-6">
+                <form id="formtodo">
+                    <div class="form-group">
+                        <input type="text" id="todoid" class="form-control" placeholder="Enter-Todo">
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-sm btn-block " id="submitbtn">
+                        + Add Todo
+                    </button>
+                    <button type="button" class="btn btn-success btn-sm btn-block d-none" id="updatebtn">
+                        + Update  Todo
+                    </button>
+                </form> 
+            </div>
+            <div class="col-md-6">
+                <ul class="list-group" id="todoList">
+                </ul>
+            </div>
+        </div>
+    </div>
+    <script src="./assets/js/app.js"></script>
+</body>
+</html>
